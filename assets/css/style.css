@@ -1,0 +1,17 @@
+/* Light neutral background with one accent colour (SDD Section 3.1). */
+:root { --gms-accent: #1f6f78; --gms-accent-dark: #17545b; }
+body { background: #f4f6f7; color: #212529; }
+.gms-nav { background: var(--gms-accent); }
+.gms-nav .nav-link.active { font-weight: 600; text-decoration: underline; text-underline-offset: 6px; }
+.btn-primary { background: var(--gms-accent); border-color: var(--gms-accent); }
+.btn-primary:hover, .btn-primary:focus { background: var(--gms-accent-dark); border-color: var(--gms-accent-dark); }
+.card { border: 1px solid #dfe4e6; box-shadow: none; }
+.stat-card .stat-value { font-size: 1.6rem; white-space: nowrap; font-weight: 600; color: var(--gms-accent-dark); }
+.stat-card .stat-label { font-size: .85rem; color: #5c6b70; text-transform: uppercase; letter-spacing: .03em; }
+.table thead th { background: #e7f0f1; font-weight: 600; font-size: .9rem; }
+.table td { vertical-align: middle; font-size: .93rem; }
+.login-wrap { max-width: 400px; margin: 9vh auto; }
+.form-label { font-weight: 500; }
+/* Brighter menu text so links meet the 4.5:1 contrast guideline on the accent colour. */
+.gms-nav .nav-link, .gms-nav .navbar-text { color: rgba(255, 255, 255, .88); }
+.gms-nav .nav-link:hover, .gms-nav .nav-link.active { color: #ffffff; }
