@@ -1,0 +1,23 @@
+{
+    "release": "1.0",
+    "procedure": "mysqldump backup, accidental delete, restore to a separate database",
+    "source_sha256": "ae71d90567a70c92456c029cf66be792fc2a5b73c1755033cca429494e6a6be6",
+    "php": "8.3.6",
+    "database": "10.11.14-MariaDB-0ubuntu0.24.04.1",
+    "os": "Linux 6.18.44-fc-v2641",
+    "utc": "2026-12-16T10:45:36Z",
+    "backup_sha256": "80944badb9445c7d7867844341f30a9dcd7aa4ad38a8be3f2af81a3b83496182",
+    "backup_bytes": 6103,
+    "backup_to_restore_seconds": 0.04,
+    "observations": {
+        "payment_recorded_before_backup": true,
+        "backup_created": true,
+        "working_copy_payment_deleted": true,
+        "restore_completed": true,
+        "restored_payment_present": true,
+        "restored_dashboard_shows_pkr_3000": true,
+        "restored_payments_page_lists_recovery_demo": true,
+        "working_dashboard_shows_pkr_0": true
+    },
+    "passed": true
+}
